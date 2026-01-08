@@ -1,0 +1,7 @@
+{
+  "name": "MathQuest: Kids Math Adventure",
+  "description": "A fun, interactive, and bilingual math learning app for 6-year-old children featuring games, rewards, and a parent dashboard.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
